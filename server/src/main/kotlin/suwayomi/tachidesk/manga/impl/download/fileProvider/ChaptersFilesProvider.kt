@@ -70,7 +70,7 @@ abstract class ChaptersFilesProvider<Type : FileType>(
 ) : DownloadedFilesProvider {
     protected val logger = KotlinLogging.logger {}
 
-    protected abstract suspend fun getImageFiles(): List<Type>
+    abstract suspend fun getImageFiles(): List<Type>
 
     protected abstract suspend fun getImageInputStream(image: Type): InputStream
 
